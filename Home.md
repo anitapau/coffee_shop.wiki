@@ -10,7 +10,7 @@ Thanh Le
 Michael Wilson  
 
 ## Sample Maven Web Application
-[Heroku Deployment Link](https://www.pivotaltracker.com/n/projects/1969647)
+[Heroku Deployment Link](https://gentle-coast-59786.herokuapp.com/)
 
 ## Available Service Endpoints
 ****User Service****

@@ -42,25 +42,11 @@ Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/maste
 Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_review.sh)    
 Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/review_delete.json)  
 
-****User Service****
-
-Create: [Create Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_user.sh)   
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred.json)  
-
-Get: [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_user.sh)  
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred.json)  
-
-Update: [Update Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_user.sh)    
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred_update.json)  
-
-Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_user.sh)  
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred_delete.json)
-
 ## Pivotal Tracker Project Management
 [Pivotal Tracker project URL](https://www.pivotaltracker.com/n/projects/1969647)
 
 ## Showcase Feature Description
-Our show
+Our showcase feature 
 
 ## Project Phase I Meeting
 Date: Friday, February 10th 2017  

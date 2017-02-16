@@ -68,8 +68,7 @@ Attendees:	Jisu Shin, Anita Paudel, Thanh le, Michael Wilson
 				Meet and Greet	  
 Topic:	Saying Hello, Gathering all the user stories from all the team members  
 Action Items:	N/A  
-Takeaways or Notes:  
-The meeting will only last 1 hour and 45 minutes  
+Takeaways or Notes:   
 The meeting will be focused on the requirements of project phase1  
 We will also divide the task among the team members.  
  
@@ -88,7 +87,7 @@ And Michael Wilson created different classes which are required to implement for
    
 				Class Design  	
 Topic:	Create different classes for the project    
-Action Items:	Michael created Review, Coffee-Shop, Person etc. classes and defined methods as suggested by all team members.  
+Action Items:	Michael created Review, Coffee-Shop, Person etc. classes and defined methods as suggested by all team members.
 Vote Score: Unanimous - Passed  
 Takeaways or Notes:  	
 Anita and Jisu will implement all the methods required for create, read, and update object status  
@@ -96,7 +95,7 @@ where-as Thanh Le and Michael will implement the methods that will be needed for
 
 				Next Meeting  			
 Topic:	Discussing when our next meeting should be  
-Action Items:	Work more on CRUD and write some code in java  
+Action Items:	Work more on CRUD and write more code in java  
 Takeaways or Notes:	Our Next Meeting will be on Monday February 13th 2017  
 Meeting Ended at 1:45 PM  
 

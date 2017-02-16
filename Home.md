@@ -48,7 +48,7 @@ Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/maste
 ## Showcase Feature Description
 As a showcase, we decided to develop "Open Now" feature for the coffee finder application.    
 When searching for a coffee shop, there will be a checkbox, called "Open Now", next to a search box.  
-If a person searches for a coffee shop with checked "Open now",  
+If a person searches for a coffee shop with checked "Open Now",  
 the result will be generated only with coffee shop(s) that opens at the time of searching.  
 We will add "Open Hours" field in description of coffee shop to use for "Open Now" feature.  
 We will also create a method to return the current day and time every time searching for a coffee shop.   

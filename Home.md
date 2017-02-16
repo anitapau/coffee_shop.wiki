@@ -65,27 +65,28 @@ Note taker:	Anita Paudel
 Attendees:	Jisu Shin, Anita Paudel, Thanh le, Michael Wilson  
 
 **Agenda Topics**  
-				Meet and Greet	  
+
+Meet and Greet	  
 Topic:	Saying Hello, Gathering all the user stories from all the team members  
 Action Items:	N/A  
 Takeaways or Notes:   
 The meeting will be focused on the requirements of project phase1  
 We will also divide the task among the team members.  
  
-				User Stories	  	       
+User Stories	  	       
 Topic:	Evaluating all different types of user stories   
 Action Items:	Choose the user stories that we want to implement in later phase.  
 Takeaways or Notes:	Selected 3 different types of user stories  
 Vote Score: Unanimous - Passed  
 
-				Design the lo-fi UI 	  
+Design the lo-fi UI 	  
 Topic:	How to Design the UI   
 Action Items:	 Draw the UI sketches for 3 different features  
 Takeaways or Notes:  	
 Thanh Le, Jisu Shin, and Anita Paudel Drew the sketches      
 And Michael Wilson created different classes which are required to implement for the feature. 
    
-				Class Design  	
+Class Design  	
 Topic:	Create different classes for the project    
 Action Items:	Michael created Review, Coffee-Shop, Person etc. classes and defined methods as suggested by all team members.
 Vote Score: Unanimous - Passed  
@@ -93,7 +94,7 @@ Takeaways or Notes:
 Anita and Jisu will implement all the methods required for create, read, and update object status  
 where-as Thanh Le and Michael will implement the methods that will be needed for the review.     
 
-				Next Meeting  			
+Next Meeting  			
 Topic:	Discussing when our next meeting should be  
 Action Items:	Work more on CRUD and write more code in java  
 Takeaways or Notes:	Our Next Meeting will be on Monday February 13th 2017  

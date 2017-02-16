@@ -15,34 +15,15 @@ Thanh Le
 ## Available Service Endpoints  
 
 ****Coffee Shop Service****
-
-Create: [Create Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_shop.sh)  
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/shop_fred.json)  
-
+Test data: Included in the Curl command itself in JSON form. Please see the .sh file. 
+It will read from the .sh (where curl command, input is given for test.) create the data with the given input.
+Create: [https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_shop.sh)  
 Get: [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shop.sh)   
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/shop_fred.json)     
 
 Update: [Update Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_shop.sh)    
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/shop_update.json)  
 
 Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_shop.sh)  
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/shop_delete.json) 
 
-****Review Service****
-
-Create: [Create Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_review.sh)    
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/review_create.json)  
-
-Get: [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_review.sh)   
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred.json)    
-
-Update: [Update Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_review.sh)      
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/review_update.json)    
-
-Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_review.sh)    
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/review_delete.json)  
-
-## Pivotal Tracker Project Management
 [Pivotal Tracker Project URL](https://www.pivotaltracker.com/n/projects/1969647)
 
 ## Showcase Feature Description
@@ -50,7 +31,7 @@ As a showcase, we decided to develop "Open Now" feature for the coffee finder ap
 When searching for a coffee shop, there will be a checkbox, called "Open Now", next to a search box.  
 If a person searches for a coffee shop with checked "Open Now",  
 the result will be generated only with coffee shop(s) that opens at the time of searching.  
-We will add "Open Hours" field in description of coffee shop to use for "Open Now" feature.  
+We will add "Open Hours" field in the description of a coffeeShop to use for "Open Now" feature.  
 We will also create a method to return the current day and time every time searching for a coffee shop.   
 
 ## Project Phase I Meeting 

@@ -17,16 +17,16 @@ Michael Wilson
 ****Coffee Shop Service****
 
 Create: [Create Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_shop.sh)  
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred.json)  
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/shop_fred.json)  
 
-Get: [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_user.sh)   
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred.json)     
+Get: [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shop.sh)   
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/shop_fred.json)     
 
-Update: [Update Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_user.sh)    
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred_update.json)  
+Update: [Update Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_shop.sh)    
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/shop_update.json)  
 
-Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_user.sh)  
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred_delete.json) 
+Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_shop.sh)  
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/shop_delete.json) 
 
 ****Review Service****
 

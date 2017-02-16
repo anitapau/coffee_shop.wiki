@@ -31,16 +31,16 @@ Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/maste
 ****Review Service****
 
 Create: [Create Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_review.sh)    
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred.json)  
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/review_create.json)  
 
-Get: [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_user.sh)   
+Get: [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_review.sh)   
 Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred.json)    
 
-Update: [Update Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_user.sh)      
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred_update.json)    
+Update: [Update Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_review.sh)      
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/review_update.json)    
 
-Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_user.sh)    
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred_delete.json)  
+Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_review.sh)    
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/review_delete.json)  
 
 ****User Service****
 

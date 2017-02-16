@@ -1,7 +1,7 @@
 #  Welcome to the Coffee Finder – Coffee Shop Review System wiki!
-Welcome to the wiki for the sample_maven_web_app development team.  
+Welcome to the wiki for the Coffee Finder – Coffee Shop development team 3.  
 Our team is committed to the development of a high quality sample web application  
-based on Java/PostgreSQL. (project/team description)
+based on Java/PostgreSQL.
 
 ## Group Members
 Anita Paudel  
@@ -60,7 +60,7 @@ Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/maste
 [Pivotal Tracker project URL](https://www.pivotaltracker.com/n/projects/1969647)
 
 ## Showcase Feature Description
-Please include a description of your showcase feature.
+Our show
 
 ## Project Phase I Meeting
 Date: Friday, February 10th 2017  

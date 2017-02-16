@@ -23,10 +23,10 @@ Get: [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/s
 Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred.json)     
 
 Update: [Update Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_user.sh)    
-Test data object: [Fred_Update.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred_update.json)  
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred_update.json)  
 
 Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_user.sh)  
-Test data object: [Delete data object](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred_delete.json) 
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred_delete.json) 
 
 ****Review Service****
 
@@ -37,10 +37,10 @@ Get: [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/s
 Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred.json)    
 
 Update: [Update Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_user.sh)      
-Test data object: [Fred_Update.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred_update.json)    
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred_update.json)    
 
 Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_user.sh)    
-Test data object: [Delete data object](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred_delete.json)  
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred_delete.json)  
 
 ****User Service****
 
@@ -51,10 +51,10 @@ Get: [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/s
 Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred.json)  
 
 Update: [Update Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_user.sh)    
-Test data object: [Fred_Update.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred_update.json)  
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred_update.json)  
 
 Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_user.sh)  
-Test data object: [Delete data object](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred_delete.json)
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred_delete.json)
 
 ## Pivotal Tracker Project Management
 [Pivotal Tracker project URL](https://www.pivotaltracker.com/n/projects/1969647)

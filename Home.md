@@ -16,7 +16,7 @@ Michael Wilson
 
 ****Coffee Shop Service****
 
-Create: [Create Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_user.sh)  
+Create: [Create Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_shop.sh)  
 Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred.json)  
 
 Get: [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_user.sh)   

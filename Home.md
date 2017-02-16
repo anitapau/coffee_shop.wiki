@@ -1,8 +1,7 @@
 #  Welcome to the Coffee Finder – Coffee Shop Review System wiki!
 Welcome to the wiki for the Coffee Finder – Coffee Shop development team 3.  
 Our team is committed to the development of the Coffee-Finder application and services platform.  
-We would like to focus on the goals of the application a customer is interested in building, what motivates these goals,  
-and specifically what application and web services features are most important to support.
+We would like to focus on the goals of the application a customer is interested in building, what motivates these goals, and specifically what application and web services features are most important to support.
 
 ## Group Members
 Anita Paudel  

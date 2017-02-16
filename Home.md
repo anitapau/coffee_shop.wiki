@@ -27,7 +27,7 @@ Test data object: [Fred_Update.json](https://github.com/anitapau/coffee_shop/blo
 Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_user.sh)  
 Test data object: [Delete data object](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred_delete.json) 
 
-****Coffee Shop Service****
+****Coffee Shop Review Service****
 
 Create: [Create Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_user.sh)  
 Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred.json)  
@@ -41,7 +41,7 @@ Test data object: [Fred_Update.json](https://github.com/anitapau/coffee_shop/blo
 Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_user.sh)  
 Test data object: [Delete data object](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred_delete.json)
 
-****Coffee Shop Review Service****
+****User Service****
 
 Create: [Create Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_user.sh)  
 Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/fred.json)  

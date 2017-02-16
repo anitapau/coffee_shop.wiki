@@ -54,9 +54,9 @@ We will add "Open Hours" field in description of coffee shop to use for "Open No
 We will also create a method to return the current day and time every time searching for a coffee shop.   
 
 ## Project Phase I Meeting 
-Date: Monday, January 30th 2017
-Date: Monday, February 6th 2017 
-Date: Friday, February 10th 2017  
+Date: Monday, January 30th 2017  
+Date: Monday, February 6th 2017   
+Date: Friday, February 10th 2017    
 
 **Meeting Information**  
 Meeting called by Anita Paudel, at University of Washington, Tacoma  

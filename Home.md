@@ -9,14 +9,19 @@ Jisu Shin
 Michael Wilson   
 Thanh Le    
 
+## Pivotal Tracker Project
+[Pivotal Tracker Project URL](https://www.pivotaltracker.com/n/projects/1969647)
+
 ## Sample Maven Web Application
 [Heroku Deployment Link](https://gentle-coast-59786.herokuapp.com/)
 
 ## Available Service Endpoints  
 
-****Coffee Shop Service****
-Test data: Included in the Curl command itself in JSON form. Please see the .sh file.  
+****Coffee Shop Service****  
+
+Test data: Included in the Curl command itself in JSON form. Please see the .sh file.    
 It will read from the .sh (where curl command, input is given for test.) create the data with the given input.  
+
 Create: [https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_shop.sh)  
 
 Create json [https://github.com/anitapau/coffee_shop/blob/master/src/scripts/Create.json]  
@@ -29,8 +34,6 @@ update_Json {https://github.com/anitapau/coffee_shop/blob/master/src/scripts/upd
 
 Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_shop.sh)   
 For test: It will take id as an endpoint and deletes the object corresponds to that id. Need to give /(1) (example to delete Shop with id 1)  
-
-[Pivotal Tracker Project URL](https://www.pivotaltracker.com/n/projects/1969647)
 
 ## Showcase Feature Description
 As a showcase, we decided to develop "Open Now" feature for the coffee finder application.    

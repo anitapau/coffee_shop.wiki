@@ -43,7 +43,7 @@ Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master
 Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/review_delete.json)  
 
 ## Pivotal Tracker Project Management
-[Pivotal Tracker project URL](https://www.pivotaltracker.com/n/projects/1969647)
+[Pivotal Tracker Project URL](https://www.pivotaltracker.com/n/projects/1969647)
 
 ## Showcase Feature Description
 As a showcase, we decided to develop "Open Now" feature for the coffee finder application.    

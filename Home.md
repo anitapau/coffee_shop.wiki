@@ -6,8 +6,8 @@ We would like to focus on the goals of the application a customer is interested 
 ## Group Members
 Anita Paudel  
 Jisu Shin  
-Thanh Le  
-Michael Wilson  
+Michael Wilson   
+Thanh Le    
 
 ## Sample Maven Web Application
 [Heroku Deployment Link](https://gentle-coast-59786.herokuapp.com/)

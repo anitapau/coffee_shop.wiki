@@ -48,6 +48,9 @@ Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/maste
 Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_shop.sh)     
 Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update.json)    
 
+## Data Sharing API Definition
+describe this common API, and provide suitable links!
+
 ## Showcase Feature Description
 As a showcase, we decided to develop "Open Now" feature for the coffee finder application.    
 When searching for a coffee shop, there will be a checkbox, called "Open Now", next to a search box.  

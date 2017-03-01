@@ -17,23 +17,36 @@ Thanh Le
 
 ## Available Service Endpoints  
 
-****Coffee Shop Service****  
+****Coffee Shop Services****    
 
-Test data: Included in the Curl command itself in JSON form. Please see the .sh file.    
-It will read from the .sh (where curl command, input is given for test.) create the data with the given input.  
+Test data: Included in the Curl command itself in JSON form. Please see the .sh file.      
+It will read from the .sh (where curl command, input is given for test.) create the data with the given input.    
 
-Create: [https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_shop.sh)  
-
-Create json [https://github.com/anitapau/coffee_shop/blob/master/src/scripts/Create.json]  
+Create: [Create Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_shop.sh)  
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/Create.json)     
  
-Get: [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shop.sh)     
+Get: [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shop.sh)  
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/Create.json)       
 
-Update: [Update Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_shop.sh)   
+Update: [Update Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_shop.sh)     
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update.json)       
 
-update_Json {https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update.json}     
+Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_shop.sh)     
+Test data object: It will take id as an endpoint and deletes the object corresponds to that id. Need to give /(1) (example to delete Shop with id 1)    
 
-Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_shop.sh)   
-For test: It will take id as an endpoint and deletes the object corresponds to that id. Need to give /(1) (example to delete Shop with id 1)  
+****Review Services****    
+
+Create: [Create Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_shop.sh)  
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/Create.json)     
+ 
+Get: [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shop.sh)  
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/Create.json)       
+
+Update: [Update Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_shop.sh)     
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update.json)       
+
+Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_shop.sh)     
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update.json)    
 
 ## Showcase Feature Description
 As a showcase, we decided to develop "Open Now" feature for the coffee finder application.    

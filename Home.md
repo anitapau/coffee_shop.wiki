@@ -25,7 +25,11 @@ It will read from the .sh (where curl command, input is given for test.) create 
 Create: [Create Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_shop.sh)  
 Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/Create.json)     
  
-Get: [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shop.sh)  
+Get: We have implemented two get functions. One for the Api data-sharing and for the general get method.
+
+Api: 
+
+General get takes the shopid in the path. [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shop.sh)  
 Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/Create.json)       
 
 Update: [Update Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_shop.sh)     
@@ -49,15 +53,11 @@ Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master
 Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update.json)    
 
 ## Data Sharing API Definition
-describe this common API, and provide suitable links!
+For the common api data sharing, we agreed that we will use the path (projectPath)/api/shops. This will return all the shops that are in the database.
+No team discussed about the api for review sharing. 
 
 ## Showcase Feature Description
-As a showcase, we decided to develop "Open Now" feature for the coffee finder application.    
-When searching for a coffee shop, there will be a checkbox, called "Open Now", next to a search box.  
-If a person searches for a coffee shop with checked "Open Now",  
-the result will be generated only with coffee shop(s) that opens at the time of searching.  
-We will add "Open Hours" field in the description of a coffeeShop to use for "Open Now" feature.  
-We will also create a method to return the current day and time every time searching for a coffee shop.   
+We will be implementing the geo-coding to the coffee shop. This feature will allow to find the near by coffeeshops based on the location sharing. We will get all the shops by location and return to the users based on the location.
 
 ## Project Phase I Meeting 
 Date: Monday, January 30th 2017  

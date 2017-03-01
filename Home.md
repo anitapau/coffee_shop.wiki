@@ -90,4 +90,61 @@ Action Items:	Work more on CRUD and write more code in java
 Takeaways or Notes:	Our Next Meeting will be on Monday February 13th 2017  
 Meeting Ended at 1:45 PM  
 
+## Project Phase II Meeting  
+Date: Friday, February 24th 2017  
+Date: Monday, February 27th 2017  
+Date: Wednesday, March 1st 2017  
 
+**Meeting Information**  
+Meeting type: Discussion about the project phase II  
+Note taker: Jisu Shin  
+Attendees: Anita Paudel, Jisu Shin, Thanh le and Michael Wilson  
+
+**Agenda Topics**  
+ 
+User Stories (30minutes)  
+Topic: Review and Update User Stories and Tasks  
+Action Items:  
+-Write new user story tasks    
+-Rank and Assign points to the stories    
+-Decide which user stories to complete by the end of phase II    
+-Mark tasks as completed    
+Takeaways or Notes:     
+With reference to the phase 1 grade report, the title of the user stories changed from develop tasks to user features  
+Added more user stories and tasks for phase2 (Showcase feature, Data persistence)  
+Moved user stories to Current Iteration or Backlog  
+
+Assigning development tasks (15minutes)  
+Topic: Assign development tasks to individuals or programming pairs  
+Action Items: Consider what tasks are best done collectively, and which tasks can be assigned  
+Takeaways or Notes:   
+Jisu had an idea of assigning,  
+Coffee shop Create&Delete services implementation -> Jisu  
+Coffee shop Read&Update services implementation -> Anita  
+Review Create&Delete services implementation -> Thanh  
+Review Read&Update services implementation -> Michael  
+Anita wanted to assign Coffee Shop CRUD services to Anita and Jisu and Review CRUD services to Michael and Thanh (programming pairs)  
+Vote Score: 		Jisu’s idea – 1		Anita’s idea – 2  
+Therefore, we decided pair programming for implementation of Model and Controller development
+
+Model and Controller development (2hours 30minutes)    
+Topic: Implementation of 70-80% of the core services with primary focus on the model and controller.    
+Action Items:    
+-Implemented Coffee Shop CRUD services into model and controller    
+-Implemented Review CRUD services into model and controller    
+Vote Score: Unanimous - Passed    
+Takeaways or Notes:    
+Need to persist data to a database. Current implementation does not connect to the database. Anita will create a table on the database and persist data to a database. Also, we need to revise the model and controller functionality.  
+
+Showcase Feature (30minutes)  
+Topic: New Showcase Feature  
+Action Items:    
+-Propose new showcase feature  
+-Research new showcase feature     
+Takeaways or Notes:  
+New Showcase feature is proposed. Jisu will work on prototyping the showcase feature. Michael will start its implementation. Anita and Thanh will keep checking on the status of showcase feature so they can add more ideas or revise.  
+
+Next Meeting (5 minutes)  
+Topic: Discussing when our next meeting should be  
+Action Items: Work more on Showcase feature and bring some ideas of GUI development  
+Takeaways or Notes: Our Next Meeting will be on Monday March 6th 2017  

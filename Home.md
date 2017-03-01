@@ -142,7 +142,17 @@ Action Items:
 -Propose new showcase feature  
 -Research new showcase feature     
 Takeaways or Notes:  
-New Showcase feature is proposed. Jisu will work on prototyping the showcase feature. Michael will start its implementation. Anita and Thanh will keep checking on the status of showcase feature so they can add more ideas or revise.  
+New Showcase feature is proposed. Jisu will work on prototyping the showcase feature. Michael will start its implementation. Anita and Thanh will keep checking on the status of showcase feature so they can add more ideas or revise.
+
+Test Cases (45minutes)  
+Topic: Endpoints, shell scripts and JSON objects for tests 
+Action Items:   
+-Create endpoints for available services
+-Create shell scripts for available services
+-Create JSON objects for available services     
+-Provide adequate documentation on the wiki page  
+Takeaways or Notes:  
+Available services are Coffee Shop CRUD services and Review CRUD services.  
 
 Next Meeting (5 minutes)  
 Topic: Discussing when our next meeting should be  

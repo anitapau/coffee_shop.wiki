@@ -1,7 +1,10 @@
 #  Welcome to the Coffee Finder – Coffee Shop Review System wiki!
 Welcome to the wiki for Team 3 Coffee Finder – Coffee Shop development.  
 Our team is committed to the development of the Coffee-Finder application and services platform.  
-We would like to focus on the goals of the application a customer is interested in building, what motivates these goals, and specifically what application and web services features are most important to support.
+We would like to focus on the goals of the application a customer is interested in building, what motivates these goals, and specifically what application and web services features are most important to support.  
+
+We have changed the Coffee Shop class to use the Review Class. For example, One call to create CoffeeShop object will create a list of Review objects, similar to BONUS EXERCISE for tutorial 4.  
+[Test Script](https://gentle-coast-59786.herokuapp.com/)
 
 ## Group Members
 Anita Paudel  

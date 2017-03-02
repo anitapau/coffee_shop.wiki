@@ -23,38 +23,37 @@ Test data: Included in the Curl command itself in JSON form. Please see the .sh 
 It will read from the .sh (where curl command, input is given for test.) create the data with the given input.    
 
 Create: [Create Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_shop.sh)  
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/Create.json)     
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_shop.sh)     
  
-Get: We have implemented two get functions. One for the Api data-sharing and for the general get method.
-
-Api: 
-
-General get takes the shopid in the path. [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shop.sh)  
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/Create.json)       
+Get: General get takes the shopid in the path.   
+[Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shop.sh)    
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shop.sh)         
 
 Update: [Update Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_shop.sh)     
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update.json)       
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_shop.sh)       
 
 Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_shop.sh)     
-Test data object: It will take id as an endpoint and deletes the object corresponds to that id. Need to give /(1) (example to delete Shop with id 1)    
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_shop.sh)   
 
 ****Review Services****    
 
-Create: [Create Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_shop.sh)  
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/Create.json)     
+Create: [Create Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_review.sh)  
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_review.sh)     
  
-Get: [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shop.sh)  
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/Create.json)       
+Get: [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_review.sh)  
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_review.sh)       
 
-Update: [Update Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_shop.sh)     
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update.json)       
+Update: [Update Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_review.sh)     
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_review.sh)       
 
-Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_shop.sh)     
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update.json)    
+Delete: [Delete Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_review.sh)     
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/delete_review.sh)    
 
 ## Data Sharing API Definition
 For the common api data sharing, we agreed that we will use the path (projectPath)/api/shops. This will return all the shops that are in the database.
-No team discussed about the api for review sharing. 
+No team discussed about the api for review sharing.   
+Coffee Shop: [Get Shop by ID](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shopById.sh)  
+Review: [Get Review by ID](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_reviewById.sh)      
 
 ## Showcase Feature Description
 We will be implementing the geo-coding to the coffee shop. This feature will allow to find the near by coffeeshops based on the location sharing. We will get all the shops by location and return to the users based on the location.

@@ -28,8 +28,7 @@ It will read from the .sh (where curl command, input is given for test.) create 
 Create: [Create Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_shop.sh)  
 Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_shop.sh)     
  
-Get: General get takes the shopid in the path.   
-[Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shopById.sh)    
+Get: [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shopById.sh) (General get takes the shopid in the path)     
 Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shopById.sh)         
 
 Update: [Update Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_shop.sh)     

@@ -170,7 +170,7 @@ Action Items:
 -Create JSON objects for available services     
 -Provide adequate documentation on the wiki page  
 Takeaways or Notes:  
-Available services are Coffee Shop CRUD services and Review CRUD services.  
+Available services are Coffee Shop Create, Get, Update, Delete services and Review Create, Get, Update, Delete services.  
 
 Next Meeting (5 minutes)  
 Topic: Discussing when our next meeting should be  

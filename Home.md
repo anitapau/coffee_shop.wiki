@@ -4,7 +4,7 @@ Our team is committed to the development of the Coffee-Finder application and se
 We would like to focus on the goals of the application a customer is interested in building, what motivates these goals, and specifically what application and web services features are most important to support.  
 
 We have changed the Coffee Shop class to use the Review Class. For example, One call to create CoffeeShop object will create a list of Review objects, similar to BONUS EXERCISE for tutorial 4.  
-[Test Script](https://gentle-coast-59786.herokuapp.com/)
+Test Script: Get method will return the combined reviews and shops based on shop id. 
 
 ## Group Members
 Anita Paudel  

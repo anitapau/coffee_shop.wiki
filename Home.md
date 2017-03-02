@@ -26,8 +26,8 @@ Create: [Create Test Script](https://github.com/anitapau/coffee_shop/blob/master
 Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_shop.sh)     
  
 Get: General get takes the shopid in the path.   
-[Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shop.sh)    
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shop.sh)         
+[Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shopById.sh)    
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shopById.sh)         
 
 Update: [Update Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_shop.sh)     
 Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_shop.sh)       
@@ -40,8 +40,8 @@ Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/maste
 Create: [Create Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_review.sh)  
 Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/create_review.sh)     
  
-Get: [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_review.sh)  
-Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_review.sh)       
+Get: [Get Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_reviewById.sh)  
+Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_reviewById.sh)       
 
 Update: [Update Test Script](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_review.sh)     
 Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/update_review.sh)       
@@ -52,8 +52,8 @@ Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/maste
 ## Data Sharing API Definition
 For the common api data sharing, we agreed that we will use the path (projectPath)/api/shops. This will return all the shops that are in the database.
 No team discussed about the api for review sharing.   
-Coffee Shop: [Get Shop by ID](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shopById.sh)  
-Review: [Get Review by ID](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_reviewById.sh)      
+Coffee Shop: [Get Shop](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shop.sh)  
+Review: [Get Review](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_review.sh)      
 
 ## Showcase Feature Description
 We will be implementing the geo-coding to the coffee shop. This feature will allow to find the near by coffeeshops based on the location sharing. We will get all the shops by location and return to the users based on the location.

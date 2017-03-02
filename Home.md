@@ -53,7 +53,7 @@ Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/maste
 
 ## Data Sharing API Definition
 For the common api data sharing, we agreed that we will use the path (projectPath)/api/shops. This will return all the shops that are in the database.
-No team discussed about the api for review sharing.   
+No team discussed about the api for review sharing. However, we have implemeted our review class in a way that if the people want to see the data of our review class then they can make a call to our getReview. That is if they use project/review url for the get, they will retrieve the data they needed. And if they want to retrieve information about particular review, they can put shopid.   
 Coffee Shop: [Get Shop](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shop.sh)  
 Review: [Get Review](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_review.sh)      
 

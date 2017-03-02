@@ -140,7 +140,7 @@ Coffee shop Create&Delete services implementation -> Jisu
 Coffee shop Read&Update services implementation -> Anita  
 Review Create&Delete services implementation -> Thanh  
 Review Read&Update services implementation -> Michael  
-Anita wanted to assign Coffee Shop CRUD services to Anita and Jisu and Review CRUD services to Michael and Thanh (programming pairs)  
+Anita wanted to assign Coffee Shop CRUD services to Anita and Jisu and Review CRUD services to Michael and Thanh (programming in pairs)  
 Vote Score: 		Jisu’s idea – 1		Anita’s idea – 2  
 Therefore, we decided pair programming for implementation of Model and Controller development
 

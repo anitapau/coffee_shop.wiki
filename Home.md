@@ -58,7 +58,7 @@ Coffee Shop: [Get Shop](https://github.com/anitapau/coffee_shop/blob/master/src/
 Review: [Get Review](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_review.sh)      
 
 ## Showcase Feature Description
-We will be implementing the geo-coding to the coffee shop. This feature will allow to find the near by coffeeshops based on the location sharing. We will get all the shops by location and return to the users based on the location.
+We will be implementing the geo-coding to the coffee shop. This feature will allow the user to keep track of coffee shops near them. We will get all the shops by location and return to the users based on the location. Users should be able to see a web page that shows them all of the information about coffee shops near them or their favorite coffee shop.
 
 ## Project Phase I Meeting 
 Date: Monday, January 30th 2017  

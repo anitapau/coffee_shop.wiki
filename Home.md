@@ -10,7 +10,10 @@ Test Script: Get method will return the combined reviews and shops based on shop
 Anita Paudel  
 Jisu Shin  
 Michael Wilson   
-Thanh Le    
+Thanh Le  
+
+## Project Demonstration  
+[Demonstration](https://docs.google.com/presentation/d/1WrNnvt0GKyU4hORau10Ya_4aBNIwnHbX7vnyOYMLcRU/edit#slide=id.p)
 
 ## Pivotal Tracker Project
 [Pivotal Tracker Project URL](https://www.pivotaltracker.com/n/projects/1969647)

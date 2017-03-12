@@ -13,7 +13,7 @@ Michael Wilson
 Thanh Le  
 
 ## Project Demonstration  
-[Demonstration](https://docs.google.com/presentation/d/1WrNnvt0GKyU4hORau10Ya_4aBNIwnHbX7vnyOYMLcRU/edit#slide=id.p)
+[Project demonstration slide & videos](https://docs.google.com/presentation/d/11FM8dTgasckz8xI7XbaxT0LT0eCmgGGRM-QXVtGP3AU/edit#slide=id.p4)
 
 ## Pivotal Tracker Project
 [Pivotal Tracker Project URL](https://www.pivotaltracker.com/n/projects/1969647)
@@ -178,3 +178,91 @@ Next Meeting (5 minutes)
 Topic: Discussing when our next meeting should be  
 Action Items: Work more on Showcase feature and bring some ideas of GUI development  
 Takeaways or Notes: Our Next Meeting will be on Monday March 6th 2017  
+
+## Project Phase III Meeting  
+Date: Monday, March 6th 2017  
+Date: Friday, March 10th 2017  
+Date: Monday, March 13th 2017  
+
+**Meeting Information**  
+Meeting type: Discussion about the project phase III  
+Note taker: Jisu Shin  
+Attendees: Anita Paudel, Jisu Shin, Michael Wilson and Thanh le
+
+**Agenda Topics**  
+ 
+User Stories (20minutes)  
+Topic: Review & Update to capture the final state of the project development   
+Action Items: 
+-Identify new required features for a web GUI (View) 
+-Add new user stories for a web GUI (View)    
+-Schedule tasks into phase III (UI development)        
+-Mark completed tasks      
+Takeaways or Notes:       
+Added more user stories and tasks for phase III  
+Moved user stories to Current Iteration
+
+Assigning development tasks (15minutes)  
+Topic: Assign development tasks to individuals or programming pairs  
+Action Items: 
+-Consider what tasks are best done collectively, and which tasks can be assigned  
+-Create the necessary team hierarchy to facilitate the project
+Takeaways or Notes:   
+We decided pair programming for development of rudimentary interactive GUI
+Anita - Submit new data (new coffee shops), Lookup existing data, Edit existing data, and Delete data
+Thanh - Submit new data (new review), Lookup existing data, Edit existing data, and Delete data
+Michael - Showcase feature front end GUI
+
+Development of a GUI (3hours 45minutes)    
+Topic: Development of a GUI to provide a web interface (View) for the services from phase I and II   
+Action Items:    
+-Build a web GUI (View) for Coffee Shop CRUD services    
+-Build a web GUI (View) for Review CRUD services    
+-Persist (save) data to the PostgreSQL database  
+-Include implementation of the common data sharing API  
+Vote Score: Unanimous - Passed    
+Takeaways or Notes:
+Anita and Thanh have worked on building a web GUI that enables CRUD for data objects.
+Michael also had his own web GUI for our coffee shop application.
+In the meeting, we revised their web GUIs or added more codes to those.  
+
+Showcase Feature (30minutes)  
+Topic: Develop a prototype GUI that enables Showcase feature functionality
+Action Items:    
+-Build a web GUI (View) for Showcase feature     
+Takeaways or Notes:  
+Michael is almost done with GUI implementation.  
+We need to check if the web GUI works with our application.  
+
+Test Cases (1hour)  
+Topic: Endpoints, shell scripts and JSON objects for tests 
+Action Items:   
+-Revise endpoints for available services
+-Revise shell scripts for available services
+-Revise JSON objects for available services     
+-Provide adequate documentation on the wiki page  
+Takeaways or Notes:  
+Updated all the test cases for phase III. 
+Added test cases for Showcase feature. 
+
+Project Demonstration (45minutes)
+Topic: Demonstrate out completed coffee shop applications in class 
+Action Items:  
+- Create artifacts for the final presentation
+- Discuss who will present
+- Practice for the presentation
+- Include artifacts on our group’s wiki page
+Takeaways or Notes: 
+We have combined with a live demonstration the use of power point slides and videos to describe and demonstrate the
+functionality of our coffee shop application.  
+Jisu created power point slides and videos. Others added more ideas to the artifacts.  
+We have rehearsed the presentation.
+
+Final Check (1hour30minutes)
+Topic: Complete implementation for the majority of the core objects of our system   
+Action Items:  
+-Wrap up data services and functionality for our entire application
+-Check if we have completed the primary goal of phase III 
+Takeaways or Notes:  
+The last thing is left for the group project is a final effort.
+Attending class is necessary.

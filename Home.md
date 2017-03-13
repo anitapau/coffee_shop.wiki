@@ -214,7 +214,7 @@ Anita - Submit new data (new coffee shops), Lookup existing data, Edit existing 
 Thanh - Submit new data (new review), Lookup existing data, Edit existing data, and Delete data  
 Michael - Showcase feature front end GUI  
 
-Development of a GUI (3hours 45minutes)      
+Development of a GUI (6hours 45minutes)      
 Topic: Development of a GUI to provide a web interface (View) for the services from phase I and II     
 Action Items:      
 -Build a web GUI (View) for Coffee Shop CRUD services      

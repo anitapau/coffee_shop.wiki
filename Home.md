@@ -2,9 +2,7 @@
 Welcome to the wiki for Team 3 Coffee Finder – Coffee Shop development.  
 Our team is committed to the development of the Coffee-Finder application and services platform.  
 We would like to focus on the goals of the application a customer is interested in building, what motivates these goals, and specifically what application and web services features are most important to support.  
-
-We have changed the Coffee Shop class to use the Review Class. For example, One call to create CoffeeShop object will create a list of Review objects, similar to BONUS EXERCISE for tutorial 4.  
-Test Script: Get method will return the combined reviews and shops based on shop id. 
+ 
 
 ## Group Members
 Anita Paudel  
@@ -214,7 +212,7 @@ Anita - Submit new data (new coffee shops), Lookup existing data, Edit existing 
 Thanh - Submit new data (new review), Lookup existing data, Edit existing data, and Delete data  
 Michael - Showcase feature front end GUI  
 
-Development of a GUI (6hours 45minutes)      
+Development of a GUI (5hours 45minutes)      
 Topic: Development of a GUI to provide a web interface (View) for the services from phase I and II     
 Action Items:      
 -Build a web GUI (View) for Coffee Shop CRUD services      
@@ -223,16 +221,16 @@ Action Items:
 -Include implementation of the common data sharing API   
 Vote Score: Unanimous - Passed    
 Takeaways or Notes:  
-Anita and Thanh have worked on building a web GUI that enables CRUD for data objects.  
-Michael also had his own web GUI for our coffee shop application.  
-In the meeting, we revised their web GUIs or added more codes to those.    
+Anita worked on building a web GUI that enables CRUD for data objects.  
+Michael also had his own web GUI for our coffee shop application which we still had bugs.  
+In the meeting, we revised the web GUIs or added more codes to those.    
 
 Showcase Feature (30minutes)   
 Topic: Develop a prototype GUI that enables Showcase feature functionality  
 Action Items:     
 -Build a web GUI (View) for Showcase feature       
 Takeaways or Notes:   
-Michael is almost done with GUI implementation.    
+Anita finished evrything for the GUI since Michael's cord did not work at the last minute.    
 We need to check if the web GUI works with our application.    
 
 Test Cases (1hour)  
@@ -268,3 +266,7 @@ Action Items:
 Takeaways or Notes:    
 The last thing is left for the group project is a final effort.  
 Attending class is necessary.  
+
+Note: The important thing that we did is created a new service called createCoffeeShopFromCommonURl which accepts a Heroku coffee shop application URL and
+implement a REST client in Java to automatically call the other group’s projects and populate
+your database with their data. Anita implemented this function.

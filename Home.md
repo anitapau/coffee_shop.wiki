@@ -13,7 +13,7 @@ Michael Wilson
 Thanh Le  
 
 ## Project Demonstration  
-[Project demonstration slides & videos](https://docs.google.com/presentation/d/11FM8dTgasckz8xI7XbaxT0LT0eCmgGGRM-QXVtGP3AU/edit?usp=sharing)  
+[Project demonstration slides & videos](https://docs.google.com/presentation/d/1l1V454N-X2sSyHekj0hc4Dz_TUzCGWNFL__frD07Nqo/edit?usp=sharing)  
 Videos are included in slides
 
 ## Pivotal Tracker Project

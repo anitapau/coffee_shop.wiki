@@ -2,7 +2,9 @@
 Welcome to the wiki for Team 3 Coffee Finder – Coffee Shop development.  
 Our team is committed to the development of the Coffee-Finder application and services platform.  
 We would like to focus on the goals of the application a customer is interested in building, what motivates these goals, and specifically what application and web services features are most important to support.  
- 
+Note: The important thing that we did is created a new service called createCoffeeShopFromCommonURl which accepts a Heroku coffee shop application URL and
+implement a REST client in Java to automatically call the other group’s projects and populate
+your database with their data. Anita implemented this function.
 
 ## Group Members
 Anita Paudel  
@@ -267,6 +269,3 @@ Takeaways or Notes:
 The last thing is left for the group project is a final effort.  
 Attending class is necessary.  
 
-Note: The important thing that we did is created a new service called createCoffeeShopFromCommonURl which accepts a Heroku coffee shop application URL and
-implement a REST client in Java to automatically call the other group’s projects and populate
-your database with their data. Anita implemented this function.

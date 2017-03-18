@@ -4,7 +4,7 @@ Our team is committed to the development of the Coffee-Finder application and se
 We would like to focus on the goals of the application a customer is interested in building, what motivates these goals, and specifically what application and web services features are most important to support.  
 Note: The important thing that we did is created a new service called createCoffeeShopFromCommonURl which accepts a Heroku coffee shop application URL and
 implement a REST client in Java to automatically call the other group’s projects and populate
-your database with their data. Anita implemented this function.
+your database with their data. Anita implemented this function. The url is https://gentle-coast-59786.herokuapp.com/tcss360/coffeeShop/common
 
 ## Group Members
 Anita Paudel  
@@ -62,7 +62,8 @@ Coffee Shop: [Get Shop](https://github.com/anitapau/coffee_shop/blob/master/src/
 Review: [Get Review](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_review.sh)      
 
 ## Showcase Feature Description
-We will be implementing the geo-coding to the coffee shop. This feature will allow the user to keep track of coffee shops near them. We will get all the shops by location and return to the users based on the location. Users should be able to see a web page that shows them all of the information about coffee shops near them or their favorite coffee shop.
+We will be implementing the geo-coding to the coffee shop. This feature will allow the user to keep track of coffee shops near them. We will get first 15 shops by location (since google map api throws error if we query more)and return to the users based on the location. Users should be able to see a web page that shows them all of the information about coffee shops near them. Also, since the onclick function for the map is slow you might need to double click.
+
 
 ## Project Phase I Meeting 
 Date: Monday, January 30th 2017  

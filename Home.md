@@ -24,7 +24,7 @@ Videos are included in slides
 
 ## Available Service Endpoints  
 
-****Coffee Shop Services****    
+****Coffee Shop Services from project phase 1 and phase 2. For phase 3 everything can be done via gui****    
 
 Test data: Included in the Curl command itself in JSON form. Please see the .sh file.      
 It will read from the .sh (where curl command, input is given for test.) create the data with the given input.    
@@ -57,7 +57,7 @@ Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/maste
 
 ## Data Sharing API Definition
 For the common api data sharing, we agreed that we will use the path (projectPath)/api/shops. This will return all the shops that are in the database.
-No team discussed about the api for review sharing. However, we have implemeted our review class in a way that if the people want to see the data of our review class then they can make a call to our getReview. That is if they use project/review url for the get, they will retrieve the data they needed. And if they want to retrieve information about particular review, they can put shopid.   
+No team discussed about the api for review sharing. However, we have implemeted our review class in a way that if the people want to see the data of our review class then they can make a call to our getReview. That is if they use project/review url for the get, they will retrieve the data they needed. And if they want to retrieve information about particular review, they can put reviewid.   
 Coffee Shop: [Get Shop](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shop.sh)  
 Review: [Get Review](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_review.sh)
 Since one or two team did not follow the api guidelines it was not easy for us to create coffeeshop from their URL.      

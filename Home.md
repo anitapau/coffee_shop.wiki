@@ -4,7 +4,7 @@ Our team is committed to the development of the Coffee-Finder application and se
 We would like to focus on the goals of the application a customer is interested in building, what motivates these goals, and specifically what application and web services features are most important to support.  
 Note: The important thing that we did is created a new service called createCoffeeShopFromCommonURl which accepts a Heroku coffee shop application URL and
 implement a REST client in Java to automatically call the other group’s projects and populate
-your database with their data. Anita implemented this function. The url is https://gentle-coast-59786.herokuapp.com/tcss360/coffeeShop/common
+your database with their data. Anita implemented this function. The path is https://gentle-coast-59786.herokuapp.com/tcss360/coffeeShop/common but this maynot be found because it is in the backend and the purpose is to take input URL and create shops.
 
 ## Group Members
 Anita Paudel  

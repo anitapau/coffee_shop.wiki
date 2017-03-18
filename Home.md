@@ -59,7 +59,8 @@ Test data object: [fred.json](https://github.com/anitapau/coffee_shop/blob/maste
 For the common api data sharing, we agreed that we will use the path (projectPath)/api/shops. This will return all the shops that are in the database.
 No team discussed about the api for review sharing. However, we have implemeted our review class in a way that if the people want to see the data of our review class then they can make a call to our getReview. That is if they use project/review url for the get, they will retrieve the data they needed. And if they want to retrieve information about particular review, they can put shopid.   
 Coffee Shop: [Get Shop](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_shop.sh)  
-Review: [Get Review](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_review.sh)      
+Review: [Get Review](https://github.com/anitapau/coffee_shop/blob/master/src/scripts/get_review.sh)
+Since one or two team did not follow the api guidelines it was not easy for us to create coffeeshop from their URL.      
 
 ## Showcase Feature Description
 We will be implementing the geo-coding to the coffee shop. This feature will allow the user to keep track of coffee shops near them. We will get first 15 shops by location (since google map api throws error if we query more)and return to the users based on the location. Users should be able to see a web page that shows them all of the information about coffee shops near them. Also, since the onclick function for the map is slow you might need to double click.
